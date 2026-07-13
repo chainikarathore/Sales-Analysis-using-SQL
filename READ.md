@@ -41,8 +41,8 @@ The primary objective is to answer real-world business questions such as:
 # 🛠 Tech Stack
 
 - SQL
-- PostgreSQL / MySQL
-- DBeaver / pgAdmin / MySQL Workbench
+- SQL / MySQL
+- MySQL Workbench
 - Git
 - GitHub
 
